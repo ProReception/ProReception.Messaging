@@ -23,6 +23,8 @@ namespace ProReception.Messaging.Messages
 
         public string VisitorCompany { get; set; }
 
+        public string Phone { get; set; }
+
         public string VisitorDivision { get; set; }
 
         public int? VisitorDivisionId { get; set; }
